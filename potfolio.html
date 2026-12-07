@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fa;
+            color: #333;
+            padding: 20px;
+        }
+
+        .container {gba(0,0,0,0.1);
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px r
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background: #dff5f0;
+            border-radius: 10px;
+        }
+
+        header h1 {
+            color: #176b60;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+            background: white;
+            z-index: 10;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #176b60;
+            border: 1px solid #176b60;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background: #176b60;
+            color: white;
+        }
+
+        section {
+            padding: 30px 15px;
+            margin: 15px 0;
+            border: 1px solid #d4e5e3;
+            border-radius: 12px;
+            scroll-margin-top: 85px;
+        }
+
+        h2 {
+            color: #176b60;
+            margin-bottom: 15px;
+        }
+
+        .profile {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .profile img {
+            width: 100%;
+            max-width: 250px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .profile-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #e9f7f5;
+            border-radius: 10px;
+            min-height: 220px;
+        }
+
+        .project-box {
+            background: #f0f7ff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .two-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .social a {
+            display: inline-block;
+            margin: 8px;
+            color: #176b60;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #dff5f0;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .profile, .two-columns {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                gap: 8px;
+            }
+
+            nav a {
+                padding: 8px 12px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header id="home">
+        <h1>Welcome to My Portfolio</h1>
+        <p>Student | AIML | Future Software Engineer</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <div class="profile">
+
+                <div class="profile-box">
+                    <img src="profile.jpg"
+                         alt="My Profile Photo">
+                </div>
+
+                <div class="project-box">
+                    <h3>My Introduction</h3>
+                    <p>Hello! I am a B.Tech AIML student.</p>
+                    <p>I am interested in Artificial Intelligence,
+                    Machine Learning and Web Development.</p>
+                    <p>My goal is to become a Software Engineer.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="project-box">
+                <h3>Project 1: Personal Portfolio</h3>
+                <p>A personal website created using HTML and CSS.</p>
+            </div>
+
+            <br>
+
+            <div class="project-box">
+                <h3>Project 2: Agrisaarthi AI</h3>
+                <p>An AI-based smart agriculture assistant.</p>
+            </div>
+        </section>
+
+        <!-- Social Media and Skills -->
+        <section>
+            <div class="two-columns">
+
+                <div class="project-box social">
+                    <h2>Social Media Links</h2>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank">LinkedIn</a>
+
+                    <a href="https://github.com/"
+                       target="_blank">GitHub</a>
+
+                    <a href="https://www.instagram.com/"
+                       target="_blank">Instagram</a>
+                </div>
+
+                <div class="project-box">
+                    <h2>Strengths and Weaknesses</h2>
+
+                    <h3>Strengths</h3>
+                    <p>Hardworking, creative and quick learner.</p>
+
+                    <br>
+
+                    <h3>Areas to Improve</h3>
+                    <p>Public speaking and time management.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Details</h2>
+
+        <p>Email: yourmail@gmail.com</p>
+        <p>Phone: Your phone number</p>
+        <p>Location: Andhra Pradesh, India</p>
+    </section>
+
+    <footer>
+        <p>© 2026 My Portfolio | All Rights Reserved</p>
+        <p>Designed with HTML and CSS</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
